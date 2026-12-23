@@ -8,6 +8,8 @@ import { ProductsPage } from "@/pages/ProductsPage";
 
 const App = () => {
   const init = useAuthStore((state: AuthState) => state.init);
+  // BASE_URL заканчивается слэшем, а basename роутера такого не переносит.
+  const basename = import.meta.env.BASE_URL.replace(/\/+$/, "") || "/";
 
   // Инициализация стора при монтировании.
   useEffect(() => {
@@ -15,7 +17,7 @@ const App = () => {
   }, [init]);
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <Routes>
         <Route path="/login" element={<LoginPage />} />
         <Route

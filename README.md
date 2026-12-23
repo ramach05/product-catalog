@@ -4,6 +4,10 @@
 
 [![CI](https://github.com/ramach05/product-catalog/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ramach05/product-catalog/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live demo](https://img.shields.io/badge/demo-open-brightgreen)](https://ramach05.github.io/product-catalog/)
+
+**Live demo:** [ramach05.github.io/product-catalog](https://ramach05.github.io/product-catalog/)
+Sign in with `emilys` / `emilyspass`.
 
 An authenticated product catalog: login against a real API, a searchable and
 sortable products table with pagination, selection across pages and an
